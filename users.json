@@ -1,0 +1,22 @@
+{
+  "admin": {
+    "salt": "ac91dbe416a950d33b5abf710fad20b7",
+    "key": "0f533e3c5995d272af1d515df0d6eb477649ceb2b9795b4d4763c1c5192dc0b8",
+    "role": "admin"
+  },
+  "alice": {
+    "salt": "8d012619c53080b0d9c01d5e60f263d0",
+    "key": "02412933e1fc9e1c36dc10a23c06c48a65c8014b4e5173861a3d90b93f209b68",
+    "role": "user"
+  },
+  "bob": {
+    "salt": "5ec7d2528d4ec4b3446a7c2cb20551c0",
+    "key": "8e88fe9ae61e93f3526ad6220197f9e0b0620ed843a766db1d28b6359e032ccd",
+    "role": "user"
+  },
+  "Connor": {
+    "salt": "e8169f7e5a733f59ebc0acbd974f4876",
+    "key": "731e57dfff617991641183c1866c00e333c88e36575874d8fd71a244f66c8200",
+    "role": "user"
+  }
+}
